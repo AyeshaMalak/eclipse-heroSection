@@ -1,0 +1,297 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ───────────── BODY ───────────── */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #1a3a4a 0%, #2a4a5a 50%, #4a3a2a 100%);
+  color: #ffffff;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* ───────────── CONTAINER ───────────── */
+.container {
+  position: relative;
+  min-height: 100vh;
+  background: url('background.png') center/cover no-repeat;
+}
+
+.container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(20, 40, 50, 0.7), rgba(30, 50, 60, 0.8));
+}
+
+/* ───────────── NAVBAR ───────────── */
+.navbar {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: rgba(20, 40, 50, 0.8);
+  backdrop-filter: blur(10px);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #ffffff;
+}
+
+.logo img {
+  width: 35px;
+  height: 35px;
+}
+
+.logo-text {
+  font-family: 'Bruno Ace', sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+/* ───────────── NAV LINKS ───────────── */
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 40px;
+}
+
+.nav-links a {
+  color: #b8d4dc;
+  text-decoration: none;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #ffffff;
+}
+
+/* ───────────── USER SECTION ───────────── */
+.user-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.user-section span {
+  font-size: 14px;
+  color: #b8d4dc;
+}
+
+.avatar {
+  width: 32px;
+  height: 32px;
+  background: linear-gradient(135deg, #ff6b35, #f7931e);
+  border-radius: 4px;
+}
+
+/* ───────────── HERO SECTION ───────────── */
+.hero-section {
+  position: relative;
+  z-index: 5;
+  text-align: center;
+  padding: 100px 40px;
+}
+
+.hero-title {
+  font-family: 'Bruno Ace', sans-serif;
+  font-weight: 400;
+  font-size: 70px;
+  line-height: 100%;
+  letter-spacing: -2%;
+  color: #ffffff;
+  margin-bottom: 80px;
+}
+
+.hero-title .highlight {
+  color: #ff8b5a;
+}
+
+/* ───────────── MEDIA CARDS ───────────── */
+.media-grid {
+  position: relative;
+  width: 100%;
+  min-height: 250px;
+  margin-bottom: 80px;
+}
+
+.media-card {
+  position: absolute;
+}
+
+.media-card.left {
+  left: 0;
+  top: 0;
+  margin-top: 100px;
+}
+
+.media-card.right {
+  right: 0;
+  top: 0;
+}
+
+.media-card img {
+  width: 280px; 
+  height: 230px; 
+  object-fit: cover;
+  background-color: #000; 
+  border: 3px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.6);
+}
+
+/* ───────────── STEAM BADGE ───────────── */
+.steam-badge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.95);
+  color: #000;
+  padding: 8px 16px;
+  margin-top: 10px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+}
+
+.steam-icon {
+  width: 32px;
+  height: 32px;
+  background: #000;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+.steam-text {
+  line-height: 1.2;
+}
+
+.steam-text .small {
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.steam-text .large {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* ───────────── TAGLINE ───────────── */
+.tagline {
+  font-family: 'Roboto Mono', monospace;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 25px;
+  letter-spacing: 0.26em; 
+  text-align: center;
+  color: #ffffff;
+  margin-top: 20px;
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 8px;
+}
+
+/* ───────────── HAMBURGER BUTTON ───────────── */
+.menu-toggle {
+  display: none;
+  font-size: 28px;
+  color: #ffffff;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.menu-toggle:hover {
+  transform: scale(1.2);
+  color: #ff8b5a;
+}
+
+/* ───────────── MOBILE NAV (hidden by default) ───────────── */
+@media (max-width: 900px) {
+  .navbar {
+    padding: 15px 20px;
+  }
+
+  .hero-title {
+    font-size: 60px;
+  }
+
+  .media-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    position: static;
+  }
+
+  .media-card {
+    position: static;
+  }
+
+  .media-card img {
+    width: 260px;
+    height: 180px;
+  }
+
+  .tagline {
+    font-size: 14px;
+  }
+}
+
+/* ───────────── SMALL SCREEN NAV (hamburger active) ───────────── */
+@media (max-width: 600px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .user-section {
+    display: none;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 70px;
+    right: 20px;
+    background: rgba(20, 40, 50, 0.95);
+    backdrop-filter: blur(10px);
+    width: 200px;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    border-radius: 0 0 10px 10px;
+    transform: translateY(-150%);
+    opacity: 0;
+    transition: all 0.3s ease;
+  }
+
+  .nav-links.active {
+    transform: translateY(0);
+    opacity: 1;
+  }
+
+  .hero-title {
+    font-size: 42px;
+  }
+
+  .tagline {
+    font-size: 12px;
+    letter-spacing: 2px;
+  }
+}

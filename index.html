@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eclipse - When Light Falls, Shadows Rise</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Bruno+Ace&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="container">
+    <nav class="navbar">
+      <div class="logo">
+        <img src="Frame 2.png" alt="logo" />
+        <span class="logo-text">ECLIPSE</span>
+      </div>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#story">Story</a></li>
+        <li><a href="#characters">Characters</a></li>
+        <li><a href="#media">Media</a></li>
+        <li><a href="#community">Community</a></li>
+      </ul>
+
+      <div class="user-section">
+        <span>Anna</span>
+        <div class="avatar"></div>
+      </div>
+
+      <!-- ✅ Hamburger Button -->
+      <button class="menu-toggle" id="menu-toggle">☰</button>
+    </nav>
+
+    <main class="hero-section">
+      <h1 class="hero-title">
+        When Light Falls,<br>
+        <span class="highlight">Shadows Rise</span>
+      </h1>
+
+      <div class="media-grid">
+        <div class="media-card left">
+          <img src="sunrise 1.png" alt="Sunset silhouette">
+          <div class="steam-badge">
+            <div class="steam-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/>
+              </svg>
+            </div>
+            <div class="steam-text">
+              <span class="small">Play For Free On</span>
+              <span class="large">STEAM</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="media-card right">
+          <img src="mountains 1.png" alt="Mountain landscape">
+          <div class="steam-badge">
+            <div class="steam-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/>
+              </svg>
+            </div>
+            <div class="steam-text">
+              <span class="small">Play For Free On</span>
+              <span class="large">STEAM</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p class="tagline">
+        Step into a world caught between dawn<br>
+        and doom — where your choices decide<br>
+        the fate of both
+      </p>
+    </main>
+  </div>
+
+  <script>
+    const menuToggle = document.getElementById('menu-toggle');
+    const navLinks = document.getElementById('nav-links');
+
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
